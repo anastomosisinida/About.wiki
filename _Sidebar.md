@@ -1,4 +1,7 @@
 ### Privacy Policy
+
+***
+
 * **[Introduction](https://github.com/anastomosisinida/About/wiki/Privacy-Policy)**
 * **[Information Collection & Use](https://github.com/anastomosisinida/About/wiki/Information-Collection-&-Use)**
 * **[Log Data](https://github.com/anastomosisinida/About/wiki/Log-Data)**
@@ -9,5 +12,10 @@
 * **[Children’s Privacy](https://github.com/anastomosisinida/About/wiki/Children's-Privacy)**
 * **[Changes to The Privacy Policy](https://github.com/anastomosisinida/About/wiki/Changes-to-This-Privacy-Policy)**
 
+***
+
 ### Terms & Conditions
+
+***
+
 **[Terms & Conditions](https://github.com/anastomosisinida/About/wiki/Terms-&-Conditions)**
