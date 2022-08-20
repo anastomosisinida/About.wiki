@@ -3,3 +3,4 @@
 * **[Information Collection & Use](https://github.com/anastomosisinida/About/wiki/Information-Collection-&-Use)**
 * **[Log Data](https://github.com/anastomosisinida/About/wiki/Log-Data)**
 * **[Cookies](https://github.com/anastomosisinida/About/wiki/Cookies)**
+* **[Service Providers](https://github.com/anastomosisinida/About/wiki/Service-Providers)**
