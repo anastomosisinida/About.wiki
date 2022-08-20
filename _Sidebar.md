@@ -6,3 +6,4 @@
 * **[Service Providers](https://github.com/anastomosisinida/About/wiki/Service-Providers)**
 * **[Security](https://github.com/anastomosisinida/About/wiki/Security)**
 * **[Link to Other Site](https://github.com/anastomosisinida/About/wiki/Link-to-Other-Site)**
+* **[Children’s Privacy](https://github.com/anastomosisinida/About/wiki/Children's-Privacy)**
