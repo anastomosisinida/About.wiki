@@ -7,3 +7,4 @@
 * **[Security](https://github.com/anastomosisinida/About/wiki/Security)**
 * **[Link to Other Site](https://github.com/anastomosisinida/About/wiki/Link-to-Other-Site)**
 * **[Children’s Privacy](https://github.com/anastomosisinida/About/wiki/Children's-Privacy)**
+* **[Changes to The Privacy Policy](https://github.com/anastomosisinida/About/wiki/Changes-to-This-Privacy-Policy)**
