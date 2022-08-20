@@ -10,4 +10,4 @@
 * **[Changes to The Privacy Policy](https://github.com/anastomosisinida/About/wiki/Changes-to-This-Privacy-Policy)**
 
 ### Terms & Conditions
-[Terms & Conditions](Giuhiu)
+**[Terms & Conditions](https://github.com/anastomosisinida/About/wiki/Terms-&-Conditions)**
